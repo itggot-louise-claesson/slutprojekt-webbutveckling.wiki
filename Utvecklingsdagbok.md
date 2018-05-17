@@ -1,3 +1,15 @@
+# 2018-05-17
+
+### Vad har jag gjort idag?
+Idag har jag gjort klart alla placeholders + börjat med delen av ena sidan som handlar om intresseanmälan. Har då gjort lite rutor där man kan fylla i text på sidan och en "select-ruta".
+
+### Vad har du lärt dig/vad var svårt?
+Jag gjorde som sagt rutor där man kan fylla i text på sidan. Detta har jag sett att det har gjorts innan, men har helt glömt av det. Därför lärde jag mig på nytt hur man gjorde detta!
+
+### Vad ska du göra nästa gång?
+Förhoppningsvis börja med lite javascript! När/om det är färdigt, börja "fylla i" placeholders på sidorna.
+
+
 # 2018-05-11
 
 Återigen glömde jag att skriva i utvecklingsdagboken, så jag skriver idag (2018-05-17).
