@@ -1,3 +1,15 @@
+
+# 2018-05-18
+
+### Vad har jag gjort idag?
+Gjort en pop-up meny och fixade textrutan.
+
+### Vad har du lärt dig/vad var svårt?
+Jag lärde mig att en ruta där man kan fylla i text på sidan kallas för textarea.
+
+### Vad ska du göra nästa gång?
+Ändra min icon för menyn och fylla i placeholders.
+
 # 2018-05-17
 
 ### Vad har jag gjort idag?
