@@ -1,7 +1,18 @@
+# 2018-05-20
+
+### Vad har jag gjort idag?
+Idag har jag gjort klart ikonerna jag ska ha, ändrat några placeholders och lagt till lite text på vissa ställen.
+
+### Vad har du lärt dig/vad var svårt?
+Jag har inte lärt mig något nytt idag, men det som var svårt var att allmänt skriva med en hand då jag har gipsat högerhanden.
+
+### Vad ska du göra nästa gång?
+Nästa gång ska jag börja på min header och några andra bilder ELLER skissa hur sidan ska se ut för desktop + börja med det. Tror det blir headern då jag tror att den är viktigast.
+
 
 # 2018-05-18
 
-### Vad har jag gjort idag?
+### Vad har du gjort idag?
 Gjort en pop-up meny och fixade textrutan.
 
 ### Vad har du lärt dig/vad var svårt?
@@ -12,7 +23,7 @@ Jag lärde mig att en ruta där man kan fylla i text på sidan kallas för texta
 
 # 2018-05-17
 
-### Vad har jag gjort idag?
+### Vad har du gjort idag?
 Idag har jag gjort klart alla placeholders + börjat med delen av ena sidan som handlar om intresseanmälan. Har då gjort lite rutor där man kan fylla i text på sidan och en "select-ruta".
 
 ### Vad har du lärt dig/vad var svårt?
@@ -26,7 +37,7 @@ Förhoppningsvis börja med lite javascript! När/om det är färdigt, börja "f
 
 Återigen glömde jag att skriva i utvecklingsdagboken, så jag skriver idag (2018-05-17).
 
-### Vad har jag gjort idag?
+### Vad har du gjort idag?
 Jag har gjort klart alla placeholders för förstasidan.
 
 ### Vad har du lärt dig/vad var svårt?
@@ -40,7 +51,7 @@ Nästa gång ska jag göra alla placeholders för andrasidan och kanske börja p
 
 Glömde skriva utvecklingsdagbok i fredags, så skriver idag.
 
-### Vad har jag gjort idag?
+### Vad har du gjort idag?
 Gjort klart de två första skisserna till min sida. Fixade även stasis och började skriva lite kod. 
 
 ### Vad har du lärt dig/vad var svårt?
