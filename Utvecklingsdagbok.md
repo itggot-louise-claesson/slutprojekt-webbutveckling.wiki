@@ -1,3 +1,27 @@
+# 2018
+
+### Vad har jag gjort idag?
+
+
+### Vad har du lärt dig/vad var svårt?
+
+
+### Vad ska du göra nästa gång?
+
+
+
+# 2018-05-21
+
+### Vad har jag gjort idag?
+Gjort klart sidan för mobilversionen och gjort en header. Har även gjort en "grund" för desktop-versionen där jag har placerad ut headern och gjort ett gridsystem för containern. 
+
+### Vad har du lärt dig/vad var svårt?
+Photoshop tycker jag allmänt är väldigt svårt, därför jag gjorde allt väldigt simpelt.
+
+### Vad ska du göra nästa gång?
+Nästa gång ska jag skissa hur sidan ska se ut på desktop och börja skriva kod. 
+
+
 # 2018-05-20
 
 ### Vad har jag gjort idag?
