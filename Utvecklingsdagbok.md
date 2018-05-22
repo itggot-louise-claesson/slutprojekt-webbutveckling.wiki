@@ -10,6 +10,18 @@
 
 
 
+# 2018-05-22
+
+### Vad har jag gjort idag?
+Gjort klart skisserna för desktop och lagt in det övergripliga som ska vara med på sidan på desktop.
+
+### Vad har du lärt dig/vad var svårt?
+Gjorde tyvärr inget som var svårt eller nytt.
+
+### Vad ska du göra nästa gång?
+Nästa gång ska jag lägga in lite bilder och om jag får tid ska jag sitta med photoshop med de bilderna.
+
+
 # 2018-05-21
 
 ### Vad har jag gjort idag?
